@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-10T12:47:35 IST" name="Suite" finished-at="2026-04-10T12:48:05 IST" duration-ms="30334">
+    <groups>
+      <group name="Regression">
+        <method signature="Test_TC_001.LE_001()[pri:0, instance:testCaseRepo.Test_TC_001@79b06cab]" name="LE_001" class="testCaseRepo.Test_TC_001"/>
+        <method signature="Test_TC_001.LE_001()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" name="LE_001" class="testCaseRepo.Test_TC_001"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="Test_TC_004.CON_001()[pri:0, instance:testCaseRepo.Test_TC_004@47d90b9e]" name="CON_001" class="testCaseRepo.Test_TC_004"/>
+        <method signature="Test_TC_004.CON_001()[pri:0, instance:testCaseRepo.Test_TC_004@4f209819]" name="CON_001" class="testCaseRepo.Test_TC_004"/>
+      </group> <!-- Smoke -->
+      <group name="System">
+        <method signature="Test_TC_001.LE_001()[pri:0, instance:testCaseRepo.Test_TC_001@79b06cab]" name="LE_001" class="testCaseRepo.Test_TC_001"/>
+        <method signature="Test_TC_004.CON_001()[pri:0, instance:testCaseRepo.Test_TC_004@47d90b9e]" name="CON_001" class="testCaseRepo.Test_TC_004"/>
+        <method signature="Test_TC_001.LE_001()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" name="LE_001" class="testCaseRepo.Test_TC_001"/>
+        <method signature="Test_TC_004.CON_001()[pri:0, instance:testCaseRepo.Test_TC_004@4f209819]" name="CON_001" class="testCaseRepo.Test_TC_004"/>
+      </group> <!-- System -->
+    </groups>
+    <test started-at="2026-04-10T12:47:35 IST" name="ChromeTest" finished-at="2026-04-10T12:48:05 IST" duration-ms="30334">
+      <class name="testCaseRepo.Test_TC_004">
+        <test-method is-config="true" signature="bsConfig(java.lang.String)[pri:0, instance:testCaseRepo.Test_TC_004@47d90b9e]" started-at="2026-04-10T12:47:50 IST" name="bsConfig" finished-at="2026-04-10T12:47:53 IST" duration-ms="2303" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bsConfig -->
+        <test-method is-config="true" signature="bmconfig()[pri:0, instance:testCaseRepo.Test_TC_004@47d90b9e]" started-at="2026-04-10T12:47:53 IST" name="bmconfig" finished-at="2026-04-10T12:47:53 IST" duration-ms="248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmconfig -->
+        <test-method signature="CON_001()[pri:0, instance:testCaseRepo.Test_TC_004@47d90b9e]" started-at="2026-04-10T12:47:53 IST" name="CON_001" finished-at="2026-04-10T12:48:04 IST" duration-ms="10871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CON_001 -->
+        <test-method is-config="true" signature="amConfig()[pri:0, instance:testCaseRepo.Test_TC_004@47d90b9e]" started-at="2026-04-10T12:48:04 IST" name="amConfig" finished-at="2026-04-10T12:48:05 IST" duration-ms="1308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfig -->
+        <test-method is-config="true" signature="acConfig()[pri:0, instance:testCaseRepo.Test_TC_004@47d90b9e]" started-at="2026-04-10T12:48:05 IST" name="acConfig" finished-at="2026-04-10T12:48:05 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfig -->
+      </class> <!-- testCaseRepo.Test_TC_004 -->
+      <class name="testCaseRepo.Test_TC_001">
+        <test-method is-config="true" signature="bsConfig(java.lang.String)[pri:0, instance:testCaseRepo.Test_TC_001@79b06cab]" started-at="2026-04-10T12:47:35 IST" name="bsConfig" finished-at="2026-04-10T12:47:38 IST" duration-ms="2777" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bsConfig -->
+        <test-method is-config="true" signature="bmconfig()[pri:0, instance:testCaseRepo.Test_TC_001@79b06cab]" started-at="2026-04-10T12:47:38 IST" name="bmconfig" finished-at="2026-04-10T12:47:41 IST" duration-ms="2562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmconfig -->
+        <test-method signature="LE_001()[pri:0, instance:testCaseRepo.Test_TC_001@79b06cab]" started-at="2026-04-10T12:47:41 IST" name="LE_001" finished-at="2026-04-10T12:47:49 IST" duration-ms="8485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="amConfig()[pri:0, instance:testCaseRepo.Test_TC_001@79b06cab]" started-at="2026-04-10T12:47:49 IST" name="amConfig" finished-at="2026-04-10T12:47:50 IST" duration-ms="1090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfig -->
+        <test-method is-config="true" signature="acConfig()[pri:0, instance:testCaseRepo.Test_TC_001@79b06cab]" started-at="2026-04-10T12:47:50 IST" name="acConfig" finished-at="2026-04-10T12:47:50 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfig -->
+      </class> <!-- testCaseRepo.Test_TC_001 -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-04-10T12:47:35 IST" name="EdgeTest" finished-at="2026-04-10T12:48:05 IST" duration-ms="30261">
+      <class name="testCaseRepo.Test_TC_004">
+        <test-method is-config="true" signature="bsConfig(java.lang.String)[pri:0, instance:testCaseRepo.Test_TC_004@4f209819]" started-at="2026-04-10T12:47:51 IST" name="bsConfig" finished-at="2026-04-10T12:47:52 IST" duration-ms="1756" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bsConfig -->
+        <test-method is-config="true" signature="bmconfig()[pri:0, instance:testCaseRepo.Test_TC_004@4f209819]" started-at="2026-04-10T12:47:52 IST" name="bmconfig" finished-at="2026-04-10T12:47:55 IST" duration-ms="2482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmconfig -->
+        <test-method signature="CON_001()[pri:0, instance:testCaseRepo.Test_TC_004@4f209819]" started-at="2026-04-10T12:47:55 IST" name="CON_001" finished-at="2026-04-10T12:48:04 IST" duration-ms="8795" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CON_001 -->
+        <test-method is-config="true" signature="amConfig()[pri:0, instance:testCaseRepo.Test_TC_004@4f209819]" started-at="2026-04-10T12:48:04 IST" name="amConfig" finished-at="2026-04-10T12:48:05 IST" duration-ms="1414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfig -->
+        <test-method is-config="true" signature="acConfig()[pri:0, instance:testCaseRepo.Test_TC_004@4f209819]" started-at="2026-04-10T12:48:05 IST" name="acConfig" finished-at="2026-04-10T12:48:05 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfig -->
+      </class> <!-- testCaseRepo.Test_TC_004 -->
+      <class name="testCaseRepo.Test_TC_001">
+        <test-method is-config="true" signature="bsConfig1()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" started-at="2026-04-10T12:47:35 IST" name="bsConfig1" finished-at="2026-04-10T12:47:35 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bsConfig1 -->
+        <test-method is-config="true" signature="bsConfig(java.lang.String)[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" started-at="2026-04-10T12:47:35 IST" name="bsConfig" finished-at="2026-04-10T12:47:38 IST" duration-ms="2776" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bsConfig -->
+        <test-method is-config="true" signature="bmconfig()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" started-at="2026-04-10T12:47:38 IST" name="bmconfig" finished-at="2026-04-10T12:47:41 IST" duration-ms="2483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmconfig -->
+        <test-method signature="LE_001()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" started-at="2026-04-10T12:47:41 IST" name="LE_001" finished-at="2026-04-10T12:47:49 IST" duration-ms="8666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="amConfig()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" started-at="2026-04-10T12:47:49 IST" name="amConfig" finished-at="2026-04-10T12:47:50 IST" duration-ms="1145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfig -->
+        <test-method is-config="true" signature="acConfig()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" started-at="2026-04-10T12:47:50 IST" name="acConfig" finished-at="2026-04-10T12:47:51 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfig -->
+        <test-method is-config="true" signature="asconfig()[pri:0, instance:testCaseRepo.Test_TC_001@3d74bf60]" started-at="2026-04-10T12:48:06 IST" name="asconfig" finished-at="2026-04-10T12:48:06 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- asconfig -->
+      </class> <!-- testCaseRepo.Test_TC_001 -->
+    </test> <!-- EdgeTest -->
+  </suite> <!-- Suite -->
+</testng-results>
